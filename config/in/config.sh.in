@@ -1,0 +1,21 @@
+#!/bin/bash
+
+# 远程服务器SCP配置
+# 复制此文件为 config.sh 并填入你的实际配置
+# cp config/in/config.sh.in config/user/config.sh
+
+# SCP服务器地址（包含完整路径）
+# 格式：user@server:/path/to/web/directory
+# 注意：这是Web根目录，makeurl.sh会上传整个output/目录到此处
+# 例如：user@your-server.com:/var/www/html
+SCP_HOST="user@your-server.com:/path/to/web/directory"
+
+# 下载token（从download.php中提取）
+DOWNLOAD_TOKEN="your_download_token"
+
+# 服务器基础URL（用于生成下载链接）
+# 例如：https://your-domain.com
+SERVER_BASE_URL="https://your-domain.com"
+
+# 可选：指定端口
+# SCP_PORT="22"

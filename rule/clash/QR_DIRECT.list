@@ -1,0 +1,8 @@
+- DOMAIN-SUFFIX,tracker-public.tjupt.org,DIRECT
+- DOMAIN-SUFFIX,tracker.byr.pt,DIRECT
+- DOMAIN-SUFFIX,moonshot.cn,DIRECT
+- DOMAIN-SUFFIX,kimi.ai,DIRECT
+- DOMAIN-SUFFIX,ug.link,DIRECT
+#免费使用
+- DOMAIN-SUFFIX,nih.gov,DIRECT
+

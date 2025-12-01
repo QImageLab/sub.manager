@@ -1,0 +1,80 @@
+# ===========================================
+# 订阅源配置文件
+# ===========================================
+# 
+# 说明：
+# 1. 这个文件包含所有的订阅源配置，包括主订阅源和额外订阅源
+# 2. 每个订阅源都是独立的"provider"，按需添加或删除
+# 3. 复制此文件为 config/user/provider.yaml 后，编辑填入你的订阅URL
+#
+# 复制命令：
+#   cp config/in/provider.yaml.in config/user/provider.yaml
+#
+# 配置说明：
+# - name: provider的名称（可自定义，建议使用简短名称）, 购买的订阅建议D.开头排在前面, 公益站G.开头排在后面
+# - url: 订阅链接（从机场获取，支持https/http/ftp）
+# - type: 协议类型（通常为http）
+# - proxy: 默认使用的代理组（通常为DIRECT或QG_自动选择）
+# - filter: 节点过滤正则表达式（可选，用于筛选特定节点）
+# - interval: 更新间隔（秒，默认86400=24小时）
+# - health-check: 健康检查配置
+#     - enable: 是否启用健康检查（true/false）
+#     - url: 健康检查URL
+#     - interval: 检查间隔（秒）
+#
+# ===========================================
+# 示例1：普通订阅源（直连）
+# 适用于大部分机场订阅
+# provider1:
+#   url: "https://example.com/api/v1/client/subscribe?token=YOUR_TOKEN_HERE"
+#   type: "http"
+#   proxy: "DIRECT"
+
+# ===========================================
+# 示例2：支持Clash的订阅链接
+# 通常以 ?clash=1 结尾
+# provider2:
+#   url: "https://example.com/link/YOUR_LINK_ID?clash=1"
+#   type: "http"
+#   proxy: "DIRECT"
+
+# ===========================================
+# 示例3：带节点过滤的订阅源（注释示例）
+# 使用正则表达式筛选特定节点
+# 说明：
+# - (?i) 表示不区分大小写
+# - (?:A|B) 表示匹配A或B
+# - (?!.*XXX) 表示不包含XXX
+# provider3:
+#   url: "https://example.com/api/v1/client/subscribe?token=YOUR_TOKEN"
+#   filter: "(?i)^(?!.*(?:重置|官网|到期|流量|剩余)).*(?:美|US)"
+#   type: "http"
+#   interval: 40000
+#   proxy: "QG_自动选择"
+
+# ===========================================
+# 更多配置选项参考：
+# 
+# 自定义健康检查：
+#   health-check:
+#     enable: true
+#     url: "http://cp.cloudflare.com/generate_204"
+#     interval: 60
+#
+# 自定义更新间隔（秒）：
+#   interval: 86400  # 24小时更新一次
+#
+# 自定义User-Agent（可能获得更多节点）：
+#   header:
+#     User-Agent: ["Clash/v1.18.0", "mihomo/1.18.3"]
+#
+# ===========================================
+# 添加更多订阅源：
+# 直接在下面按照上述格式添加新的订阅源即可
+#
+# your_provider_name:
+#   url: "your_subscription_url_here"
+#   type: "http"
+#   proxy: "DIRECT"
+#
+# ===========================================

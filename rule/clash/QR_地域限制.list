@@ -1,0 +1,74 @@
+# 本规则文件用于：必须美国/欧洲等特定地区IP的服务
+# 港澳台、新加坡等亚洲节点都不行的服务
+
+# 开发工具和服务
+# Docker Hub - 禁止亚洲地区访问（包括港澳台、新加坡）
+- DOMAIN-KEYWORD,docker,QG_手动选择
+- DOMAIN-SUFFIX,docker.com,QG_手动选择
+- DOMAIN-SUFFIX,docker.io,QG_手动选择
+
+# GitHub - 避免IP频繁切换导致账户被封禁
+- DOMAIN-SUFFIX,github.com,QG_ChatGPT
+- DOMAIN-SUFFIX,github.io,QG_ChatGPT
+- DOMAIN-SUFFIX,githubusercontent.com,QG_ChatGPT
+- DOMAIN-SUFFIX,githubassets.com,QG_ChatGPT
+- DOMAIN-SUFFIX,githubapp.com,QG_ChatGPT
+
+# GitLab - 避免IP频繁切换导致账户被封禁
+- DOMAIN-SUFFIX,gitlab.com,QG_ChatGPT
+- DOMAIN-SUFFIX,gitlab.io,QG_ChatGPT
+
+# Discord - 避免IP频繁切换触发安全验证或封号
+- DOMAIN-KEYWORD,discord,QG_ChatGPT
+- DOMAIN-SUFFIX,discord.com,QG_ChatGPT
+- DOMAIN-SUFFIX,discordapp.com,QG_ChatGPT
+- DOMAIN-SUFFIX,discord.gg,QG_ChatGPT
+
+# Reddit - 避免IP频繁切换触发验证或限制
+- DOMAIN-SUFFIX,reddit.com,QG_ChatGPT
+- DOMAIN-SUFFIX,redd.it,QG_ChatGPT
+- DOMAIN-SUFFIX,redditmedia.com,QG_ChatGPT
+- DOMAIN-SUFFIX,redditstatic.com,QG_ChatGPT
+
+# Steam - 避免IP频繁切换导致账户锁定
+- DOMAIN-SUFFIX,steamcommunity.com,QG_ChatGPT
+- DOMAIN-SUFFIX,steampowered.com,QG_ChatGPT
+- DOMAIN-SUFFIX,steamserver.net,QG_ChatGPT
+- DOMAIN-SUFFIX,steamstatic.com,QG_ChatGPT
+- DOMAIN-SUFFIX,steamusercontent.com,QG_ChatGPT
+
+# Firefox 插件 - addons.mozilla.org 需要美区IP
+- DOMAIN-SUFFIX,mozilla.org,QG_ChatGPT
+- DOMAIN-SUFFIX,firefox.com,QG_ChatGPT
+
+# 流媒体服务（需要特定地区IP，通常是美国）
+# Netflix - 严格地域限制，需要特定国家IP
+- DOMAIN-KEYWORD,netflix,QG_ChatGPT
+- DOMAIN-SUFFIX,netflix.com,QG_ChatGPT
+- DOMAIN-SUFFIX,nflxvideo.net,QG_ChatGPT
+- DOMAIN-SUFFIX,nflximg.net,QG_ChatGPT
+- DOMAIN-SUFFIX,nflxso.net,QG_ChatGPT
+
+# Disney+ - 严格地域限制
+- DOMAIN-SUFFIX,disneyplus.com,QG_ChatGPT
+- DOMAIN-SUFFIX,disney-plus.net,QG_ChatGPT
+- DOMAIN-SUFFIX,dssott.com,QG_ChatGPT
+
+# Spotify - 严格地域限制
+- DOMAIN-KEYWORD,spotify,QG_ChatGPT
+- DOMAIN-SUFFIX,spotify.com,QG_ChatGPT
+- DOMAIN-SUFFIX,scdn.co,QG_ChatGPT
+
+# 王者荣耀国际服（可能需要特定地区）
+- DOMAIN-SUFFIX,intlgame.com,QG_ChatGPT
+- DOMAIN-SUFFIX,honorofkings.com,QG_ChatGPT
+- DOMAIN-SUFFIX,honorofkingsworld.com,QG_ChatGPT
+- DOMAIN-SUFFIX,iegcom.com,QG_ChatGPT
+- DOMAIN-SUFFIX,vasdgame.com,QG_ChatGPT
+- DOMAIN-SUFFIX,sgameglobal.com,QG_ChatGPT
+
+# 其他服务
+- DOMAIN-SUFFIX,claw.cloud,QG_ChatGPT
+
+# 美国政府网站（可选，已注释）
+# - DOMAIN-SUFFIX,gov,QG_ChatGPT

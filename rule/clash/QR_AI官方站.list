@@ -1,0 +1,58 @@
+- DOMAIN-SUFFIX,ai.com,QG_ChatGPT
+- DOMAIN-KEYWORD,openai,QG_ChatGPT
+- DOMAIN-SUFFIX,chatgpt.com,QG_ChatGPT
+- DOMAIN-SUFFIX,openai.com,QG_ChatGPT
+- DOMAIN-SUFFIX,oaistatic.com,QG_ChatGPT
+- DOMAIN-SUFFIX,oaiusercontent.com,QG_ChatGPT
+- DOMAIN-KEYWORD,openaicom-api,QG_ChatGPT
+- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,QG_ChatGPT
+
+# gpt chat
+- DOMAIN-KEYWORD,perplexity,QG_ChatGPT
+- DOMAIN-SUFFIX,ciciai.com,QG_ChatGPT
+- DOMAIN-SUFFIX,byteoversea.com,QG_ChatGPT
+- DOMAIN-SUFFIX,devv.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,poe.com,QG_ChatGPT
+- DOMAIN-SUFFIX,felo.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,bolt.new,QG_ChatGPT
+- DOMAIN-SUFFIX,thinkany.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,hika.fyi,QG_ChatGPT
+- DOMAIN-SUFFIX,genspark.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,grok.com,QG_ChatGPT
+- DOMAIN-KEYWORD,huggingface,QG_ChatGPT
+- DOMAIN-SUFFIX,flowith.io,QG_ChatGPT
+- DOMAIN-SUFFIX,3min.top,QG_ChatGPT
+- DOMAIN-SUFFIX,coze.com,QG_ChatGPT
+- DOMAIN-SUFFIX,dify.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,mistral.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,abacus.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,lambda.chat,QG_ChatGPT
+- DOMAIN-SUFFIX,monica.im,QG_ChatGPT
+- DOMAIN-SUFFIX,you.com,QG_ChatGPT
+- DOMAIN-SUFFIX,z.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,phind.com,QG_ChatGPT
+- DOMAIN-SUFFIX,x.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,twitter.com,QG_ChatGPT
+- DOMAIN-SUFFIX,x.com,QG_ChatGPT
+- DOMAIN-SUFFIX,claude.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,anthropic.com,QG_ChatGPT
+
+# agent
+- DOMAIN-KEYWORD,cursor,QG_ChatGPT
+- DOMAIN-SUFFIX,cursor.sh,QG_ChatGPT
+- DOMAIN-SUFFIX,cursorapi.com,QG_ChatGPT
+- DOMAIN,manus.im,QG_ChatGPT
+- DOMAIN-KEYWORD,manus,QG_ChatGPT
+- DOMAIN-SUFFIX,trae.ai,QG_ChatGPT
+
+# 国际AI服务
+- DOMAIN-SUFFIX,midjourney.com,QG_ChatGPT
+- DOMAIN-SUFFIX,stability.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,replicate.com,QG_ChatGPT
+- DOMAIN-SUFFIX,runway.ml,QG_ChatGPT
+- DOMAIN-SUFFIX,character.ai,QG_ChatGPT
+- DOMAIN-SUFFIX,jasper.ai,QG_ChatGPT
+
+# 国内AI服务的国际站（如果有）
+# GLM国际站
+- DOMAIN-SUFFIX,bigmodel.ai,QG_ChatGPT

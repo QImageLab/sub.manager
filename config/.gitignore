@@ -1,0 +1,4 @@
+# 配置文件模板（复制后编辑）
+user/config.sh
+user/provider.yaml
+user/extraprovider.yaml

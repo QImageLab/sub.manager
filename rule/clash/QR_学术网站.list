@@ -1,0 +1,40 @@
+- DOMAIN-SUFFIX,las.ac.cn,QP_office
+- DOMAIN-SUFFIX,cnki.net,QP_office
+#science好像ban代理了?,dns解析错误,需要关闭节点的dns才可以
+- DOMAIN-SUFFIX,www.science.org,QP_office
+- DOMAIN-SUFFIX,nature.com,QP_office
+- DOMAIN-SUFFIX,springernature.com,QP_office
+- DOMAIN-SUFFIX,altmetric.com,QP_office
+- DOMAIN-SUFFIX,.adnxs.com,QP_office
+- DOMAIN-SUFFIX,springer.com,QP_office
+#免费使用
+#- DOMAIN-SUFFIX,nih.gov,QP_office
+- DOMAIN-SUFFIX,acs.org,QP_office
+- DOMAIN-SUFFIX,wiley.com,QP_office
+- DOMAIN-SUFFIX,scienceconnect.io,QP_office
+- DOMAIN-SUFFIX,elsevier.com,QP_office
+- DOMAIN-SUFFIX,scitation.org,QP_office
+- DOMAIN-SUFFIX,optica.org,QP_office
+- DOMAIN-SUFFIX,aip.org,QP_office
+- DOMAIN-SUFFIX,aps.org,QP_office
+- DOMAIN-SUFFIX,iop.org,QP_office
+- DOMAIN-SUFFIX,ieee.org,QP_office
+- DOMAIN-KEYWORD,webofknowledge,QP_office
+- DOMAIN-KEYWORD,clarivate,QP_office
+- DOMAIN-KEYWORD,webofscience,QP_office
+- DOMAIN-KEYWORD,sciencedirect,QP_office
+- DOMAIN-KEYWORD,sciencedirectassets,QP_office
+- DOMAIN-KEYWORD,elseviercdn,QP_office
+# JSTOR - 需要学校IP或付费订阅
+- DOMAIN-SUFFIX,jstor.org,QP_office
+# Scopus - 需要学校IP或付费订阅
+- DOMAIN-SUFFIX,scopus.com,QP_office
+# PNAS - 美国国家科学院院刊
+- DOMAIN-SUFFIX,pnas.org,QP_office
+# Cell Press
+- DOMAIN-SUFFIX,cell.com,QP_office
+# The Lancet
+- DOMAIN-SUFFIX,thelancet.com,QP_office
+#
+## iop
+- IP-CIDR,10.127.6.0/24,QP_office,no-resolve

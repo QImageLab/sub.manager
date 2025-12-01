@@ -1,0 +1,516 @@
+# 本规则文件用于：任意非中国大陆IP可访问的服务
+# 港澳台、新加坡、日韩、欧美等节点都可以
+
+# ==========================================
+# 自建站点
+# ==========================================
+
+# ==========================================
+# 机场.代理服务商.论坛
+# ==========================================
+- DOMAIN-KEYWORD,skyvpn,QG_自动选择
+- DOMAIN-KEYWORD,anyrouter,QG_自动选择
+- DOMAIN-KEYWORD,qtycloud,QG_自动选择
+- DOMAIN-KEYWORD,ovocloud,QG_自动选择
+- DOMAIN-KEYWORD,foxcode,QG_自动选择
+- DOMAIN-SUFFIX,mojie.mx,QG_自动选择
+- DOMAIN-SUFFIX,smjc.top,QG_自动选择
+- DOMAIN-KEYWORD,smjc.com,QG_自动选择
+- DOMAIN-SUFFIX,dev88.tech,QG_自动选择
+- DOMAIN-SUFFIX,newcli.com,QG_自动选择
+- DOMAIN-SUFFIX,netlib.re,QG_自动选择
+- DOMAIN-SUFFIX,springsunday.net,QG_自动选择
+- DOMAIN-SUFFIX,on.springsunday.net,QG_自动选择
+- DOMAIN-SUFFIX,521pokemon.com,QG_自动选择
+- DOMAIN-SUFFIX,hdcmct.org,QG_自动选择
+- DOMAIN-SUFFIX,linux.do,QG_自动选择
+- DOMAIN-SUFFIX,appinn.net,QG_自动选择
+- DOMAIN-SUFFIX,edu.kg,QG_自动选择
+- DOMAIN-SUFFIX,h-e.top,QG_自动选择
+- DOMAIN-SUFFIX,hxi.me,QG_自动选择
+- DOMAIN-SUFFIX,zxiaoruan.cn,QG_自动选择
+- DOMAIN-SUFFIX,88996.cloud,QG_自动选择
+- DOMAIN-SUFFIX,duckcoding.com,QG_自动选择
+
+# ==========================================
+# 学术资源（免费开放，但需翻墙）
+# ==========================================
+- DOMAIN-SUFFIX,arxiv.org,QG_自动选择
+- DOMAIN-SUFFIX,researchgate.net,QG_自动选择
+- DOMAIN-KEYWORD,libgen,QG_自动选择
+- DOMAIN-KEYWORD,scihub,QG_自动选择
+- DOMAIN-KEYWORD,sci-hub,QG_自动选择
+- DOMAIN-SUFFIX,sci-hub.se,QG_自动选择
+- DOMAIN-SUFFIX,sci-hub.st,QG_自动选择
+- DOMAIN-SUFFIX,sci-hub.ru,QG_自动选择
+- DOMAIN-SUFFIX,sci-hub.in,QG_自动选择
+
+# ==========================================
+# 科研和学术工具
+# ==========================================
+- DOMAIN-SUFFIX,biorender.com,QG_自动选择
+- DOMAIN-KEYWORD,biorender,QG_自动选择
+- DOMAIN-SUFFIX,socscistatistics.com,QG_自动选择
+- DOMAIN-SUFFIX,quantum-espresso.org,QG_自动选择
+- DOMAIN-SUFFIX,rcsb.org,QG_自动选择
+# DOI 和学术引用
+- DOMAIN-SUFFIX,doi.org,QG_自动选择
+- DOMAIN-SUFFIX,crossref.org,QG_自动选择
+- DOMAIN-SUFFIX,orcid.org,QG_自动选择
+
+# ==========================================
+# 开发平台和工具
+# ==========================================
+# Cloudflare Workers/Pages
+- DOMAIN-SUFFIX,workers.dev,QG_自动选择
+- DOMAIN-SUFFIX,pages.dev,QG_自动选择
+
+# Vercel
+- DOMAIN-SUFFIX,vercel.app,QG_自动选择
+- DOMAIN-SUFFIX,vercel.com,QG_自动选择
+
+# Netlify
+- DOMAIN-SUFFIX,netlify.app,QG_自动选择
+- DOMAIN-SUFFIX,netlify.com,QG_自动选择
+
+# Render
+- DOMAIN-SUFFIX,render.com,QG_自动选择
+- DOMAIN-SUFFIX,onrender.com,QG_自动选择
+
+# Railway
+- DOMAIN-SUFFIX,railway.app,QG_自动选择
+- DOMAIN-SUFFIX,up.railway.app,QG_自动选择
+
+# Fly.io
+- DOMAIN-SUFFIX,fly.io,QG_自动选择
+- DOMAIN-SUFFIX,fly.dev,QG_自动选择
+
+# Heroku
+- DOMAIN-SUFFIX,heroku.com,QG_自动选择
+- DOMAIN-SUFFIX,herokuapp.com,QG_自动选择
+
+# Replit
+- DOMAIN-SUFFIX,replit.com,QG_自动选择
+- DOMAIN-SUFFIX,repl.it,QG_自动选择
+- DOMAIN-SUFFIX,repl.co,QG_自动选择
+
+# Glitch
+- DOMAIN-SUFFIX,glitch.com,QG_自动选择
+- DOMAIN-SUFFIX,glitch.me,QG_自动选择
+
+# CodeSandbox
+- DOMAIN-SUFFIX,codesandbox.io,QG_自动选择
+- DOMAIN-SUFFIX,csb.app,QG_自动选择
+
+# StackBlitz
+- DOMAIN-SUFFIX,stackblitz.com,QG_自动选择
+- DOMAIN-SUFFIX,stackblitz.io,QG_自动选择
+
+# 免费托管平台（传统型）
+- DOMAIN-SUFFIX,serv00.net,QG_自动选择
+- DOMAIN-SUFFIX,serv00.com,QG_自动选择
+- DOMAIN-SUFFIX,infinityfree.net,QG_自动选择
+- DOMAIN-SUFFIX,000webhost.com,QG_自动选择
+- DOMAIN-SUFFIX,000webhostapp.com,QG_自动选择
+- DOMAIN-SUFFIX,freehostia.com,QG_自动选择
+- DOMAIN-SUFFIX,awardspace.com,QG_自动选择
+- DOMAIN-SUFFIX,awardspace.net,QG_自动选择
+- DOMAIN-SUFFIX,byethost.com,QG_自动选择
+- DOMAIN-SUFFIX,byet.host,QG_自动选择
+- DOMAIN-SUFFIX,x10hosting.com,QG_自动选择
+- DOMAIN-SUFFIX,x10.mx,QG_自动选择
+
+# 其他开发工具
+- DOMAIN-SUFFIX,lobehub.com,QG_自动选择
+
+# ==========================================
+# 软件源和包管理器
+# ==========================================
+# Python
+- DOMAIN-SUFFIX,pypi.org,QG_自动选择
+- DOMAIN-SUFFIX,pythonhosted.org,QG_自动选择
+- DOMAIN-SUFFIX,python.org,QG_自动选择
+
+# Node.js / JavaScript
+- DOMAIN-SUFFIX,npmjs.org,QG_自动选择
+- DOMAIN-SUFFIX,npmjs.com,QG_自动选择
+- DOMAIN-SUFFIX,nodejs.org,QG_自动选择
+- DOMAIN-SUFFIX,yarnpkg.com,QG_自动选择
+
+# .NET
+- DOMAIN-SUFFIX,nuget.org,QG_自动选择
+
+# Windows 包管理
+- DOMAIN-SUFFIX,chocolatey.org,QG_自动选择
+- DOMAIN-SUFFIX,winget.run,QG_自动选择
+- DOMAIN-SUFFIX,winstall.app,QG_自动选择
+- DOMAIN-SUFFIX,scoop.sh,QG_自动选择
+
+# Ruby
+- DOMAIN-SUFFIX,rubygems.org,QG_自动选择
+- DOMAIN-SUFFIX,ruby-lang.org,QG_自动选择
+
+# Rust
+- DOMAIN-SUFFIX,crates.io,QG_自动选择
+- DOMAIN-SUFFIX,static.crates.io,QG_自动选择
+
+# Go
+- DOMAIN-SUFFIX,pkg.go.dev,QG_自动选择
+- DOMAIN-SUFFIX,proxy.golang.org,QG_自动选择
+- DOMAIN-SUFFIX,sum.golang.org,QG_自动选择
+
+# PHP
+- DOMAIN-SUFFIX,packagist.org,QG_自动选择
+- DOMAIN-SUFFIX,getcomposer.org,QG_自动选择
+
+# Java / Maven
+- DOMAIN-SUFFIX,maven.org,QG_自动选择
+- DOMAIN-SUFFIX,repo.maven.apache.org,QG_自动选择
+- DOMAIN-SUFFIX,search.maven.org,QG_自动选择
+
+# Gradle
+- DOMAIN-SUFFIX,gradle.org,QG_自动选择
+- DOMAIN-SUFFIX,services.gradle.org,QG_自动选择
+
+# Homebrew (macOS)
+- DOMAIN-SUFFIX,brew.sh,QG_自动选择
+
+# Conda
+- DOMAIN-SUFFIX,anaconda.org,QG_自动选择
+- DOMAIN-SUFFIX,conda.io,QG_自动选择
+
+# Linux 发行版镜像（非大陆镜像）
+- DOMAIN-SUFFIX,ubuntu.com,QG_自动选择
+- DOMAIN-SUFFIX,debian.org,QG_自动选择
+- DOMAIN-SUFFIX,archlinux.org,QG_自动选择
+- DOMAIN-SUFFIX,fedoraproject.org,QG_自动选择
+- DOMAIN-SUFFIX,centos.org,QG_自动选择
+
+# ==========================================
+# 技术社区和论坛
+# ==========================================
+- DOMAIN-SUFFIX,stackoverflow.com,QG_自动选择
+- DOMAIN-SUFFIX,stackexchange.com,QG_自动选择
+- DOMAIN-SUFFIX,medium.com,QG_自动选择
+- DOMAIN-SUFFIX,dev.to,QG_自动选择
+- DOMAIN-SUFFIX,ycombinator.com,QG_自动选择
+
+# ==========================================
+# 开发文档和资源（国内访问慢）
+# ==========================================
+- DOMAIN-SUFFIX,rust-lang.org,QG_自动选择
+- DOMAIN-SUFFIX,golang.org,QG_自动选择
+- DOMAIN-SUFFIX,kotlinlang.org,QG_自动选择
+- DOMAIN-SUFFIX,developer.mozilla.org,QG_自动选择
+- DOMAIN-SUFFIX,mdn.io,QG_自动选择
+
+# ==========================================
+# 代码托管平台（国内访问慢或不稳定）
+# ==========================================
+- DOMAIN-SUFFIX,bitbucket.org,QG_自动选择
+- DOMAIN-SUFFIX,sourceforge.net,QG_自动选择
+
+# ==========================================
+# 知识和百科
+# ==========================================
+- DOMAIN-SUFFIX,wikipedia.org,QG_自动选择
+- DOMAIN-SUFFIX,wikimedia.org,QG_自动选择
+- DOMAIN-SUFFIX,wikidata.org,QG_自动选择
+
+# ==========================================
+# 通讯工具
+# ==========================================
+# Telegram
+- DOMAIN-KEYWORD,telegram,QG_自动选择
+- DOMAIN-SUFFIX,telegram.org,QG_自动选择
+- DOMAIN-SUFFIX,t.me,QG_自动选择
+- DOMAIN-SUFFIX,tdesktop.com,QG_自动选择
+- DOMAIN-SUFFIX,telegra.ph,QG_自动选择
+- DOMAIN-SUFFIX,telesco.pe,QG_自动选择
+- IP-CIDR,91.108.4.0/22,QG_自动选择,no-resolve
+- IP-CIDR,91.108.8.0/22,QG_自动选择,no-resolve
+- IP-CIDR,91.108.12.0/22,QG_自动选择,no-resolve
+- IP-CIDR,91.108.16.0/22,QG_自动选择,no-resolve
+- IP-CIDR,91.108.56.0/22,QG_自动选择,no-resolve
+- IP-CIDR,149.154.160.0/20,QG_自动选择,no-resolve
+
+# ==========================================
+# 游戏平台
+# ==========================================
+
+# Epic Games
+- DOMAIN-SUFFIX,epicgames.com,QG_自动选择
+- DOMAIN-SUFFIX,unrealengine.com,QG_自动选择
+
+# 游戏资源
+- DOMAIN-SUFFIX,nexusmods.com,QG_自动选择
+- DOMAIN-SUFFIX,nexus-cdn.com,QG_自动选择
+
+# ==========================================
+# 社交媒体和内容平台
+# ==========================================
+- DOMAIN-SUFFIX,pinterest.com,QG_自动选择
+
+
+# ==========================================
+# 硬件厂商和开发工具（国内访问慢或不稳定）
+# ==========================================
+# AMD
+- DOMAIN-SUFFIX,amd.com,QG_自动选择
+
+# NVIDIA
+- DOMAIN-SUFFIX,nvidia.com,QG_自动选择
+- DOMAIN-SUFFIX,developer.nvidia.com,QG_自动选择
+
+# Intel
+- DOMAIN-SUFFIX,intel.com,QG_自动选择
+- DOMAIN-SUFFIX,software.intel.com,QG_自动选择
+- DOMAIN-KEYWORD,oneapi,QG_自动选择
+
+# Qualcomm
+- DOMAIN-SUFFIX,qualcomm.com,QG_自动选择
+- DOMAIN-SUFFIX,developer.qualcomm.com,QG_自动选择
+
+# ARM
+- DOMAIN-SUFFIX,arm.com,QG_自动选择
+- DOMAIN-SUFFIX,developer.arm.com,QG_自动选择
+
+# Apple Developer
+- DOMAIN-SUFFIX,developer.apple.com,QG_自动选择
+- DOMAIN-SUFFIX,devimages-cdn.apple.com,QG_自动选择
+
+# IBM
+- DOMAIN-SUFFIX,ibm.com,QG_自动选择
+- DOMAIN-SUFFIX,developer.ibm.com,QG_自动选择
+
+# Oracle
+- DOMAIN-SUFFIX,oracle.com,QG_自动选择
+- DOMAIN-SUFFIX,java.com,QG_自动选择
+- DOMAIN-SUFFIX,openjdk.org,QG_自动选择
+
+# ==========================================
+# 应用商店和软件下载
+# ==========================================
+- DOMAIN-SUFFIX,f-droid.org,QG_自动选择
+- DOMAIN-KEYWORD,apkpure,QG_自动选择
+- DOMAIN-KEYWORD,apkmirror,QG_自动选择
+- DOMAIN-SUFFIX,appstorrent.ru,QG_自动选择
+
+# ==========================================
+# 资源下载站
+# ==========================================
+- DOMAIN-SUFFIX,archive.org,QG_自动选择
+- DOMAIN-SUFFIX,1337x.to,QG_自动选择
+- DOMAIN-SUFFIX,rarbgprx.org,QG_自动选择
+
+# ==========================================
+# 常见 .io 域名（开发和托管平台）
+# ==========================================
+# 注意：不使用宽泛的 DOMAIN-SUFFIX,io 规则，而是列出常见的具体域名
+# 已在前面定义的 .io 域名：github.io, gitlab.io, codesandbox.io 等
+- DOMAIN-SUFFIX,itch.io,QG_自动选择
+- DOMAIN-SUFFIX,socket.io,QG_自动选择
+- DOMAIN-SUFFIX,keybase.io,QG_自动选择
+- DOMAIN-SUFFIX,shields.io,QG_自动选择
+- DOMAIN-SUFFIX,badgen.net,QG_自动选择
+
+# 常见 .edu 域名（国际教育机构）
+# 注意：不使用宽泛的 DOMAIN-SUFFIX,edu 规则，国内大学通常是 .edu.cn
+- DOMAIN-SUFFIX,mit.edu,QG_自动选择
+- DOMAIN-SUFFIX,stanford.edu,QG_自动选择
+- DOMAIN-SUFFIX,berkeley.edu,QG_自动选择
+- DOMAIN-SUFFIX,harvard.edu,QG_自动选择
+- DOMAIN-SUFFIX,cornell.edu,QG_自动选择
+- DOMAIN-SUFFIX,princeton.edu,QG_自动选择
+- DOMAIN-SUFFIX,yale.edu,QG_自动选择
+- DOMAIN-SUFFIX,columbia.edu,QG_自动选择
+- DOMAIN-SUFFIX,upenn.edu,QG_自动选择
+- DOMAIN-SUFFIX,caltech.edu,QG_自动选择
+- DOMAIN-SUFFIX,cmu.edu,QG_自动选择
+- DOMAIN-SUFFIX,uchicago.edu,QG_自动选择
+- DOMAIN-SUFFIX,ox.ac.uk,QG_自动选择
+- DOMAIN-SUFFIX,cam.ac.uk,QG_自动选择
+
+# 免费域名后缀（常被封禁，但有合法用途）
+# 这些域名后缀免费提供，常被用于搭建个人API、博客、公益分享站
+- DOMAIN-SUFFIX,cc,QG_自动选择
+- DOMAIN-SUFFIX,re,QG_自动选择
+- DOMAIN-SUFFIX,to,QG_自动选择
+- DOMAIN-SUFFIX,tk,QG_自动选择
+- DOMAIN-SUFFIX,ml,QG_自动选择
+- DOMAIN-SUFFIX,ga,QG_自动选择
+- DOMAIN-SUFFIX,cf,QG_自动选择
+- DOMAIN-SUFFIX,gq,QG_自动选择
+
+
+# ==========================================
+# 特定服务
+# ==========================================
+# 网站统计和分析服务（可混淆IP地址）
+- DOMAIN-KEYWORD,umami.is,QG_自动选择
+- DOMAIN-SUFFIX,plausible.io,QG_自动选择
+- DOMAIN-SUFFIX,matomo.org,QG_自动选择
+- DOMAIN-SUFFIX,mixpanel.com,QG_自动选择
+- DOMAIN-SUFFIX,amplitude.com,QG_自动选择
+- DOMAIN-SUFFIX,hotjar.com,QG_自动选择
+- DOMAIN-SUFFIX,segment.com,QG_自动选择
+- DOMAIN-SUFFIX,segment.io,QG_自动选择
+
+# 隐私搜索引擎（不追踪用户）
+- DOMAIN-SUFFIX,duckduckgo.com,QG_自动选择
+- DOMAIN-SUFFIX,startpage.com,QG_自动选择
+- DOMAIN-SUFFIX,searx.space,QG_自动选择
+
+# ==========================================
+# CDN 和静态资源（国内访问慢或被墙）
+# ==========================================
+# JS CDN
+- DOMAIN-SUFFIX,jsdelivr.net,QG_自动选择
+- DOMAIN-SUFFIX,unpkg.com,QG_自动选择
+- DOMAIN-SUFFIX,cdnjs.com,QG_自动选择
+- DOMAIN-SUFFIX,cdnjs.cloudflare.com,QG_自动选择
+- DOMAIN-SUFFIX,rawgit.com,QG_自动选择
+- DOMAIN-SUFFIX,statically.io,QG_自动选择
+
+# 字体 CDN
+- DOMAIN-SUFFIX,fonts.googleapis.com,QG_自动选择
+- DOMAIN-SUFFIX,fonts.gstatic.com,QG_自动选择
+- DOMAIN-SUFFIX,typekit.net,QG_自动选择
+- DOMAIN-SUFFIX,use.typekit.net,QG_自动选择
+
+# 图标库
+- DOMAIN-SUFFIX,fontawesome.com,QG_自动选择
+- DOMAIN-SUFFIX,icons8.com,QG_自动选择
+- DOMAIN-SUFFIX,simpleicons.org,QG_自动选择
+
+# ==========================================
+# 博客评论系统（国内访问慢或被墙）
+# ==========================================
+- DOMAIN-SUFFIX,disqus.com,QG_自动选择
+- DOMAIN-SUFFIX,disquscdn.com,QG_自动选择
+- DOMAIN-SUFFIX,utteranc.es,QG_自动选择
+- DOMAIN-SUFFIX,giscus.app,QG_自动选择
+- DOMAIN-SUFFIX,cusdis.com,QG_自动选择
+- DOMAIN-SUFFIX,commento.io,QG_自动选择
+- DOMAIN-SUFFIX,remark42.com,QG_自动选择
+- DOMAIN-SUFFIX,isso-comments.de,QG_自动选择
+
+# ==========================================
+# 公共服务和工具
+# ==========================================
+# Gravatar - 头像服务
+- DOMAIN-SUFFIX,gravatar.com,QG_自动选择
+- DOMAIN-SUFFIX,wp.com,QG_自动选择
+- DOMAIN-SUFFIX,wordpress.com,QG_自动选择
+
+# 短链接服务
+- DOMAIN-SUFFIX,bit.ly,QG_自动选择
+- DOMAIN-SUFFIX,t.co,QG_自动选择
+- DOMAIN-SUFFIX,goo.gl,QG_自动选择
+- DOMAIN-SUFFIX,ow.ly,QG_自动选择
+- DOMAIN-SUFFIX,tinyurl.com,QG_自动选择
+
+# 图床和图片服务
+- DOMAIN-SUFFIX,imgur.com,QG_自动选择
+- DOMAIN-SUFFIX,imgbb.com,QG_自动选择
+- DOMAIN-SUFFIX,sm.ms,QG_自动选择
+- DOMAIN-SUFFIX,postimg.cc,QG_自动选择
+
+# Pastebin 和代码分享
+- DOMAIN-SUFFIX,pastebin.com,QG_自动选择
+- DOMAIN-SUFFIX,paste.ee,QG_自动选择
+- DOMAIN-SUFFIX,hastebin.com,QG_自动选择
+- DOMAIN-SUFFIX,gist.github.com,QG_自动选择
+
+# ==========================================
+# 网盘和文件分享平台（国内访问慢或被墙）
+# ==========================================
+# 主流云存储
+- DOMAIN-SUFFIX,dropbox.com,QG_自动选择
+- DOMAIN-SUFFIX,dropboxusercontent.com,QG_自动选择
+- DOMAIN-SUFFIX,box.com,QG_自动选择
+- DOMAIN-SUFFIX,boxcdn.net,QG_自动选择
+- DOMAIN-SUFFIX,pcloud.com,QG_自动选择
+- DOMAIN-SUFFIX,mega.nz,QG_自动选择
+- DOMAIN-SUFFIX,mega.io,QG_自动选择
+
+# 文件传输和分享
+- DOMAIN-SUFFIX,wetransfer.com,QG_自动选择
+- DOMAIN-SUFFIX,wt.tl,QG_自动选择
+- DOMAIN-SUFFIX,sendanywhere.com,QG_自动选择
+- DOMAIN-SUFFIX,filemail.com,QG_自动选择
+- DOMAIN-SUFFIX,fromsmash.com,QG_自动选择
+- DOMAIN-SUFFIX,transfer.sh,QG_自动选择
+- DOMAIN-SUFFIX,file.io,QG_自动选择
+
+# 文件托管和下载站
+- DOMAIN-SUFFIX,mediafire.com,QG_自动选择
+- DOMAIN-SUFFIX,4shared.com,QG_自动选择
+- DOMAIN-SUFFIX,zippyshare.com,QG_自动选择
+- DOMAIN-SUFFIX,uploaded.net,QG_自动选择
+- DOMAIN-SUFFIX,rapidgator.net,QG_自动选择
+- DOMAIN-SUFFIX,turbobit.net,QG_自动选择
+- DOMAIN-SUFFIX,nitroflare.com,QG_自动选择
+- DOMAIN-SUFFIX,keep2share.cc,QG_自动选择
+
+# ==========================================
+# 云服务商和 VPS 提供商
+# ==========================================
+# 域名注册商
+- DOMAIN-SUFFIX,godaddy.com,QG_自动选择
+- DOMAIN-SUFFIX,namecheap.com,QG_自动选择
+- DOMAIN-SUFFIX,name.com,QG_自动选择
+- DOMAIN-SUFFIX,gandi.net,QG_自动选择
+- DOMAIN-SUFFIX,namesilo.com,QG_自动选择
+- DOMAIN-SUFFIX,dynadot.com,QG_自动选择
+- DOMAIN-SUFFIX,porkbun.com,QG_自动选择
+
+# 主流云服务商（国际站）
+- DOMAIN-SUFFIX,aws.amazon.com,QG_自动选择
+- DOMAIN-SUFFIX,amazonaws.com,QG_自动选择
+- DOMAIN-SUFFIX,cloudfront.net,QG_自动选择
+- DOMAIN-SUFFIX,digitalocean.com,QG_自动选择
+- DOMAIN-SUFFIX,digitaloceanspaces.com,QG_自动选择
+- DOMAIN-SUFFIX,linode.com,QG_自动选择
+- DOMAIN-SUFFIX,vultr.com,QG_自动选择
+- DOMAIN-SUFFIX,hetzner.com,QG_自动选择
+- DOMAIN-SUFFIX,ovh.com,QG_自动选择
+- DOMAIN-SUFFIX,ovhcloud.com,QG_自动选择
+
+# 国内云服务商国际站
+- DOMAIN-SUFFIX,alibabacloud.com,QG_自动选择
+- DOMAIN-SUFFIX,aliyun-inc.com,QG_自动选择
+- DOMAIN-SUFFIX,tencentcloud.com,QG_自动选择
+# 腾讯云 EdgeOne - 边缘安全加速平台（不对中国大陆提供服务）
+- DOMAIN-SUFFIX,edgeone.ai,QG_自动选择
+- DOMAIN-SUFFIX,tencentedgeone.com,QG_自动选择
+
+# CDN 服务商
+- DOMAIN-SUFFIX,cloudflare.com,QG_自动选择
+- DOMAIN-SUFFIX,fastly.com,QG_自动选择
+- DOMAIN-SUFFIX,fastly.net,QG_自动选择
+- DOMAIN-SUFFIX,akamai.com,QG_自动选择
+- DOMAIN-SUFFIX,akamaiedge.net,QG_自动选择
+- DOMAIN-SUFFIX,bunny.net,QG_自动选择
+- DOMAIN-SUFFIX,bunnycdn.com,QG_自动选择
+- DOMAIN-SUFFIX,keycdn.com,QG_自动选择
+- DOMAIN-SUFFIX,stackpath.com,QG_自动选择
+
+# 专业 VPS 和服务器提供商
+- DOMAIN-SUFFIX,contabo.com,QG_自动选择
+- DOMAIN-SUFFIX,hostinger.com,QG_自动选择
+- DOMAIN-SUFFIX,bluehost.com,QG_自动选择
+- DOMAIN-SUFFIX,siteground.com,QG_自动选择
+- DOMAIN-SUFFIX,dreamhost.com,QG_自动选择
+- DOMAIN-SUFFIX,hostgator.com,QG_自动选择
+- DOMAIN-SUFFIX,a2hosting.com,QG_自动选择
+
+# 专用服务器和托管
+- DOMAIN-SUFFIX,serverspace.io,QG_自动选择
+- DOMAIN-SUFFIX,scaleway.com,QG_自动选择
+- DOMAIN-SUFFIX,upcloud.com,QG_自动选择
+- DOMAIN-SUFFIX,kamatera.com,QG_自动选择
+
+- DOMAIN-SUFFIX,aka.ms,QG_自动选择
+- DOMAIN-SUFFIX,azureedge.net,QG_自动选择
+
